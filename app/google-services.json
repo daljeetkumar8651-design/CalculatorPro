@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "672453069850",
+    "project_id": "calculator-pro-58899",
+    "storage_bucket": "calculator-pro-58899.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:672453069850:android:e9dc4c27ad44b9873015a3",
+        "android_client_info": {
+          "package_name": "com.daljeet.calculatorpro"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "672453069850-243qv9sgsj1754uqn6mhctiq1jdiphb7.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCA9fLdrJwaZlQsTcGA-VnOkJmD1GyOef4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "672453069850-243qv9sgsj1754uqn6mhctiq1jdiphb7.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
